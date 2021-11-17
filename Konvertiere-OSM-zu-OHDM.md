@@ -1,4 +1,6 @@
-`java -classpath <Ihr-jdbc-Treiber.jar> -jar OHDMConverter.jar -i intermediate_parameter -d ohdm_parameter`
+```
+java -classpath <Ihr-jdbc-Treiber.jar> -jar OHDMConverter.jar -i intermediate_parameter -d ohdm_parameter
+```
 
 Eine neue OHDM-Instanz wird normalerweise durch eine OSM-Datei eingerichtet, die in die Zwischendatenbank geparst wurde.
 
@@ -18,7 +20,9 @@ Die Geometrie von A und B wird sich (notwendigerweise) nicht ändern. Auch das O
 
 Beispiele:
 
-`<node id="xx" ... lat="..." long="..."/>`
+```
+<node id="xx" ... lat="..." long="..."/>
+```
 
 beschreibt eine reine Geometrie. Es sind keine Objektinformationen vorhanden. Dieser Knoten (Punkt) wird nur (!) als Teil eines Weges oder einer Relation verwendet, nicht aber als eigenständiges Objekt.
 
@@ -30,21 +34,26 @@ beschreibt eine reine Geometrie. Es sind keine Objektinformationen vorhanden. Di
 
 Dieser Knoten beschreibt eine Geometrie (einen Punkt), aber auch ein Objekt: Es handelt sich um ein Verkehrssignal. OHDM betrachtet jede OSM-Entität als ein Objekt, wenn sie entweder einen Namen oder ein Kartenmerkmal hat.
 
-`<node id="xx" lat=".." long="..">`
-  `<tag k='name' v='hier_ist_ein_name' />`
-`</node>`
+```
+<node id="xx" lat=".." long="..">
+  <tag k='name' v='hier_ist_ein_name' />
+</node>
+```
 
 Und warum? Die Benutzer hatten das Bedürfnis, diesem Punkt einen Namen zu geben. Das ist ein Objekt.
 
 In jeder Osm-Entität kann es mehrere Tags geben.
 
-`<node id='xx' ... lat='52.4413316' lon='13.5936747'>`
-    `<tag k='crossing' v='traffic_signals' />`
-    `<tag k='autobahn' v='verkehrssignale' />`
-    `<tag k='taktiles_Pflaster' v='ja' />`
-    `<tag k='verkehrssignale:richtung' v='rückwärts' />`
-    `<tag k='Verkehrssignale:Ton' v='ja' />`
-`</node>`
+```
+<node id='xx' ... lat='52.4413316' lon='13.5936747'>
+    <tag k='crossing' v='traffic_signals' />
+    <tag k='highway' v='traffic_signals' />
+    <tag k='tactile_paving' v='yes' />
+    <tag k='traffic_signals:direction' v='backward' />
+    <tag k='traffic_signals:sound' v='yes' />
+</node>
+
+```
 
 Hier sind die Regeln:
 
