@@ -46,5 +46,5 @@ In jeder Osm-Entität kann es mehrere Tags geben.
 
 Hier sind die Regeln:
 
-*     OSM-Entitäten sind Objekte, wenn sie ein Namens-Tag oder ein Karten-Feature haben
-*     alle anderen Tags werden zur Beschreibung der Beziehung zwischen Objekt und Geometrie verwendet.
+* OSM-Entitäten sind Objekte, wenn sie ein Namens-Tag oder ein Karten-Feature haben
+* alle anderen Tags werden zur Beschreibung der Beziehung zwischen Objekt und Geometrie verwendet.
