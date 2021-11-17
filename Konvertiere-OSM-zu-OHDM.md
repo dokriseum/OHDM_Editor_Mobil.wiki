@@ -2,7 +2,24 @@
 
 ***
 
-...
+# Import von OSM-Dateien in die Zwischendatenbank
+
+```
+java -classpath <Ihr-jdbc-Treiber.jar> -jar OHDMConverter.jar -o IhreDatei.osm -i Zwischenparameter
+```
+
+Dies ist der erste Schritt zur Integration und Verarbeitung von Daten mit OHDM. Dieser Vorgang wird vom OHDMConverter mit den Parametern -o und -i durchgeführt.
+
+Der Prozess ist einfach:
+
+1. Ein XML-SAX-Parser parst die osm-Datei
+2. Für jeden Knoteneintrag in der osm-Datei wird eine Knoten-Tabellenzeile erstellt.
+3. Für jeden Way-Eintrag in der Osm-Datei wird eine Way-Tabellenzeile erstellt. Zusätzliche waynode-Zeilen werden entsprechend hinzugefügt.
+4. Für jeden Relation-Eintrag in der Osm-Datei wird ein Relationstabelleneintrag erstellt. Dementsprechend werden zusätzliche Relationmember-Zeilen hinzugefügt.
+
+Dieser erste Schritt ist hauptsächlich eine Konvertierung von XML- in SQL-Tabellen. Die einzige Berechnung ist erforderlich, um die classid aus der OHDM-Klassifikationstabelle auf der Grundlage der beschriebenen Kartenmerkmale in den osm-Eintrags-Tags zu finden.
+
+Ein kleiner Film zeigt den Prozess anhand von Beispieldaten.
 
 ***
 
