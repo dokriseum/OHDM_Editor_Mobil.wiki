@@ -22,8 +22,10 @@ Beispiele:
 
 beschreibt eine reine Geometrie. Es sind keine Objektinformationen vorhanden. Dieser Knoten (Punkt) wird nur (!) als Teil eines Weges oder einer Relation verwendet, nicht aber als eigenständiges Objekt.
 
-`<node id="xx" ... lat=".." long="..">
+`<node id="xx" ... lat=".." long=".."> \\
+
   <tag k='highway' v='traffic_signals' />
+
 </node>`
 
 Dieser Knoten beschreibt eine Geometrie (einen Punkt), aber auch ein Objekt: Es handelt sich um ein Verkehrssignal. OHDM betrachtet jede OSM-Entität als ein Objekt, wenn sie entweder einen Namen oder ein Kartenmerkmal hat.
