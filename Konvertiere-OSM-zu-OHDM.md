@@ -4,6 +4,8 @@
 
 # Import von OSM-Dateien in die Zwischendatenbank
 
+![Converter OHDM](https://camo.githubusercontent.com/ee0105cf772fdb86c1a3a49a37f72e64ce650702679e9957b46b54a5d1505c54/687474703a2f2f7777772e6f68646d2e6e65742f7075626c696350696374757265732f6f32692e706e67)
+
 ```
 java -classpath <Ihr-jdbc-Treiber.jar> -jar OHDMConverter.jar -o IhreDatei.osm -i Zwischenparameter
 ```
@@ -26,6 +28,8 @@ Ein kleiner Film zeigt den Prozess anhand von Beispieldaten.
 ***
 
 ***
+
+![OHDM Converter](https://camo.githubusercontent.com/6bcdf2cd8002c9573002089e1499a2558318212d5e805cca4995e08f158e2b5d/687474703a2f2f7777772e6f68646d2e6e65742f7075626c696350696374757265732f6932642e706e67)
 
 ```
 java -classpath <Ihr-jdbc-Treiber.jar> -jar OHDMConverter.jar -i intermediate_parameter -d ohdm_parameter
