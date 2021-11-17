@@ -1,3 +1,15 @@
+Übersetzung von: https://github.com/OpenHistoricalDataMap/OHDMConverter/wiki/
+
+***
+
+...
+
+***
+
+***
+
+***
+
 ```
 java -classpath <Ihr-jdbc-Treiber.jar> -jar OHDMConverter.jar -i intermediate_parameter -d ohdm_parameter
 ```
